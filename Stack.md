@@ -28,7 +28,7 @@ Send invitations
 Issue invitationURL<br>
 
 
-## Login、Signup(役割3)
+## Login、Signup(Role3)
 Admin、general Signup and Login<br>
 That's bound with invitations, so it's could be done related to invitations
 
@@ -50,4 +50,9 @@ event: {<br>
 members array<br>
 image array<br>
 }<br>
-URLを送る→参加・不参加を確定→ページに入れる<br>
+
+## User Flow 
+Admin: Issue URL and send invitation by email<br>
+-> General: check if attend or not attend and submit<br>
+-> General: Signup and login<br>
+-> General: Enter event page, Can do image upload and see other people's photo. Admin: See the member list which accept, pending, deny invitations 
