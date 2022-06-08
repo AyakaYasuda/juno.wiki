@@ -20,6 +20,6 @@ Juno(The goddess of wedding)<br>
 From June 8th<br>　　
 
 
-## 方針
+## Policy
 * We need to create a prototype which doesn't have much design and functions(To be simple)
 * After second phase, we have a plan to add some functions(Such as forgot password)
