@@ -2,8 +2,10 @@
 * If someone has something to discuss, please write in List!!
 
 ## List
+* Would be written something
 
 ## Pending
+* Would be written something
 
 ## Done
 * Implement GoogleAuth? => Yes
