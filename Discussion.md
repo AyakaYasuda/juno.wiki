@@ -1,4 +1,3 @@
-# Discussion
 * If someone has something to discuss, please write in List!!
 
 ## List
