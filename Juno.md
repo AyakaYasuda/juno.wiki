@@ -1,26 +1,25 @@
-# 概要
+# General Info
 
 
-## 目的<br>
-招待を送って管理できるアプリ<br>
-イベント関連(結婚式に限らないが、今回は結婚式がターゲット)<br>
+## Purpose of this app
+* An app which can be sent invitations to manage it 
+* In this phase, we focus on wedding
+
+## Member
+* Ayaka
+* Sho
+* Fumina
+* Kyosuke
 
 
-## メンバー<br>
-Ayaka<br>
-Sho<br>
-Fumina<br>
-Kyosuke<br>
+## Title
+Juno(The goddess of wedding)<br>
 
 
-## タイトル<br>
-Juno(結婚の女神)<br>
+## Schedule
+From June 8th<br>　　
 
 
-## スケジュール<br>
-水・木くらいから始動<br>　　
-
-
-## 方針<br>
-見た目のデザインは最小限でスタート(グラデーションを背景に。ごちゃごちゃさせない。特定の写真は使わない)。<br>
- 最小の機能構成に。後で機能を足していく。<br>
+## 方針
+* We need to create a prototype which doesn't have much design and functions(To be simple)
+* After second phase, we have a plan to add some functions(Such as forgot password)
