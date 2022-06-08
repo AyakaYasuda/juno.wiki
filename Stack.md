@@ -1,36 +1,35 @@
 # Technology
 
 ## Frontend
-TypeScript<br>
-React<br>
-Redux toolkit?<br>
-Responsive: True<br>
+* TypeScript
+* React
+* Redux toolkit?
+* Responsive: True
 
 ## Backend
-AWS:  API Gateway lambda<br>
-DB: RDS<br>
+* AWS:  API Gateway lambda
+* DB: RDS
 
 ## General(Role1)
-file-upload<br>
-Delete(Only own image)<br>
-Imagelist<br>
-Attendance check<br>
-Upload Image(To be seen by everyone which entered event page<br>
-Download(If possible)<br>
-Preview(If possible)<br>
+* file-upload
+* Delete(Only own image)
+* Imagelist
+* Attendance check
+* Upload Image(To be seen by everyone which entered event page
+* Download(If possible)
+* Preview(If possible)
 
 ## Admin(Role2)
-Manage member<br>
-See Members list<br>
-Authentication<br>
-Send invitations
-→Manage who are attending<br>
-Issue invitationURL<br>
+* Manage member
+* See Members list
+* Authentication
+* Send invitations→Manage who are attending
+* Issue invitationURL<br>
 
 
 ## Login、Signup(Role3)
-Admin、general Signup and Login<br>
-That's bound with invitations, so it's could be done related to invitations
+* Admin、general Signup and Login
+* That's bound with invitations, so it's could be done related to invitations
 
 DB model<br>
 user: {<br>
