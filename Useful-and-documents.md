@@ -1,1 +1,1 @@
-xfun::embed_file("Juno_flowchart.pdf")
+<embed src="/Users/owner/Desktop/June_flowchart.pdf" type="application/pdf">
