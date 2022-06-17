@@ -3,7 +3,7 @@
 ## Frontend
 * TypeScript
 * React
-* Redux toolkit?
+* Redux toolkit
 * Responsive: True
 
 ## Backend
