@@ -1,5 +1,8 @@
 # Technology
 
+## Design
+* Figma
+
 ## Frontend
 * TypeScript
 * React
@@ -8,6 +11,7 @@
 
 ## Backend
 * AWS:  API Gateway lambda
+* Swagger
 * DB: DynamoDB(No SQL)
 
 ## General(Role1)
