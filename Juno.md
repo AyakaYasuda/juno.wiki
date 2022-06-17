@@ -3,7 +3,6 @@
 
 ## Purpose of this app
 * An app which can be sent invitations to manage it 
-* In this phase, we focus on wedding
 
 ## Member
 * Ayaka
