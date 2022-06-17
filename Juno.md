@@ -2,7 +2,8 @@
 
 
 ## Purpose of this app
-* An app which can be sent invitations to manage it 
+* An app which can be sent invitations to manage it
+* The app name derived from the ancient Roman goddess "Juno" which is for wedding
 
 ## Member
 * Ayaka
