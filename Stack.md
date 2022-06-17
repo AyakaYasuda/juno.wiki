@@ -8,7 +8,7 @@
 
 ## Backend
 * AWS:  API Gateway lambda
-* DB: RDS
+* DB: DynamoDB(No SQL)
 
 ## General(Role1)
 * file-upload
