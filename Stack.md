@@ -7,7 +7,7 @@
 * TypeScript
 * React
 * Redux toolkit
-* Responsive: True
+* Tailwind
 
 ## Backend
 * AWS:  API Gateway lambda
